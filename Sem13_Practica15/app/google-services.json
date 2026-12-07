@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "572382452091",
+    "project_id": "sem13practica15",
+    "storage_bucket": "sem13practica15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:572382452091:android:225a92bb1ce5c2849645de",
+        "android_client_info": {
+          "package_name": "com.example.sem13_practica15"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBW839VEadFtgOnvnOfphvtUqfLJQwnAwk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
